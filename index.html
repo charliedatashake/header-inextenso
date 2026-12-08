@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maquette du header refondu, In Extenso</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:#101010;background:#f3f4f8}
+a{color:inherit}
+.note{background:#101010;color:#fff;font-size:13px;padding:10px 24px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.note label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.note .sp{flex:1}
+.top{background:#fff;border-bottom:1px solid #e5e7ef;font-size:13px}
+.top .in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px 24px}
+.top .grow{flex:1}
+.lang{display:flex;gap:8px;color:#555}
+.btn{background:#14206e;color:#fff;border-radius:20px;padding:7px 16px;text-decoration:none;font-weight:600}
+.btn.o{background:#fff;color:#14206e;border:1px solid #14206e}
+.dd{position:relative}
+.dd>span,.dd>a{cursor:pointer;text-decoration:none;font-weight:600}
+.dd .sub{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid #e5e7ef;border-radius:8px;padding:8px;min-width:240px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.dd:hover .sub{display:block}
+.sub a{display:block;padding:6px 8px;border-radius:4px;text-decoration:none}
+.sub a:hover{background:#eef1fb}
+header.main{background:#fff;box-shadow:0 1px 0 #e5e7ef;position:relative}
+header.main .in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:0 24px;height:72px}
+.logo{font-weight:800;font-size:22px;color:#14206e;text-decoration:none;margin-right:24px;letter-spacing:-.5px}
+.nav{display:flex;gap:2px;height:100%}
+.item{height:100%;display:flex;align-items:center}
+.item>.lab{padding:0 14px;height:100%;display:flex;align-items:center;font-weight:600;font-size:15px;border-bottom:3px solid transparent;cursor:pointer;text-decoration:none}
+.item:hover>.lab{border-color:#1e88e5;color:#14206e}
+.item .lab.nc{cursor:default}
+.mega{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;border-top:1px solid #e5e7ef;box-shadow:0 16px 32px rgba(0,0,0,.08);z-index:20}
+.item:hover .mega{display:block}
+.mega .in2{max-width:1280px;margin:0 auto;padding:24px;display:flex;gap:32px;flex-wrap:wrap}
+.col{min-width:200px;flex:1}
+.col h4{margin:0 0 10px;font-size:13px;color:#555;font-weight:600}
+.col a,.col .soon{display:block;padding:5px 6px;margin:0 -6px;border-radius:4px;text-decoration:none;font-size:14px}
+.col a:hover{background:#eef1fb;color:#14206e}
+.soon{color:#888;font-style:italic;display:none!important}
+body.show-soon .soon{display:block!important}
+.soon .tag{font-style:normal;font-size:11px;background:#FFFF7D;color:#101010;border-radius:2px;padding:1px 5px;margin-left:6px}
+.foot{max-width:1280px;margin:0 auto;padding:0 24px 16px}
+.all{display:inline-block;margin-top:4px;font-weight:600;color:#14206e!important}
+.why{max-width:1280px;margin:32px auto;padding:0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:#fff;border-radius:8px;padding:20px;border:1px solid #e5e7ef}
+.card h3{margin:0 0 8px;font-size:16px}
+.card p,.card li{font-size:14px;line-height:1.5;color:#333}
+.kpi{font-size:32px;font-weight:700;color:#14206e}
+#tip{position:fixed;pointer-events:none;background:#101010;color:#fff;font-size:12px;padding:6px 8px;border-radius:4px;display:none;z-index:99;max-width:360px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #e5e7ef;padding:6px;text-align:left}
+</style>
+</head>
+<body>
+<div class="note">
+<span>Maquette de travail datashake, 8 décembre 2026. Survolez les entrées du menu, puis chaque lien pour voir sa destination.</span>
+<span class="sp"></span>
+<label><input type="checkbox" id="soon"> Afficher les pages à venir de la roadmap éditoriale</label>
+</div>
+
+<div class="top"><div class="in">
+<div class="lang"><span>FR</span><a href="#">EN</a><a href="#">ES</a><a href="#">NL</a><a href="#">IT</a><a href="#">DE</a></div>
+<div class="grow"></div>
+<div class="dd"><a data-u="/decouvrir-in-extenso/">In Extenso</a>
+<div class="sub" id="ie"></div></div>
+<div class="dd"><span>Nous rejoindre</span>
+<div class="sub"><a data-u="https://recrute.inextenso.fr/">Candidats</a><a data-u="/decouvrir-in-extenso/rejoindre-in-extenso/">Cabinets</a></div></div>
+<a class="btn o" data-u="https://www.inexweb.fr/">Espace client</a>
+<a class="btn" data-u="/contact/">Contactez-nous</a>
+</div></div>
+
+<header class="main"><div class="in">
+<a class="logo" data-u="/">In Extenso</a>
+<nav class="nav" id="nav"></nav>
+</div></header>
+
+<section class="why">
+<div class="cards">
+<div class="card"><div class="kpi" id="k1"></div><p>liens dans le header proposé, contre 103 aujourd'hui (88 URL différentes). Aucun doublon, aucun lien vers « # » ni vers l'accueil, hors logo.</p></div>
+<div class="card"><h3>La logique de l'audit</h3><p>Les cinq entrées présentées pendant l'audit, Nos services, Vos enjeux, Votre profil, Vos secteurs et Nos agences, plus Ressources et Inexweb. Le groupe, le recrutement, l'espace client et le contact passent dans la barre du haut.</p></div>
+<div class="card"><h3>Uniquement des pages existantes</h3><p>Tous les liens noirs mènent à une page en ligne. Les pages de la roadmap à créer (cochez la case en haut) viendront compléter chaque colonne à leur publication, sans toucher à la structure.</p></div>
+</div>
+<div class="card" style="margin-top:16px"><h3>Ce qui passe dans le footer</h3><p>Notre gouvernance, Notre code d'éthique, Notre engagement citoyen, les agences en Belgique, au Luxembourg, en Espagne, en Suisse et au Maroc, les 12 sites du groupe de la fenêtre « Nos sites Web » et le sélecteur France, Belgique, Suisse.</p></div>
+</section>
+<div id="tip"></div>
+
+<script>
+const S=(t,v)=>({soon:t,v}); // page à venir
+const NAV=[
+ {lab:"Nos services",u:"/nos-offres/",note:"Lien actif une fois /nos-offres/ complétée. En attendant, intitulé non cliquable.",cols:[
+  {h:"Expertise comptable et gestion",l:[["Comptabilité","/nos-offres/comptabilite/",20],["Fiscalité","/nos-offres/fiscalite/",1600],["Gestion de société","/nos-offres/gestion-de-societe/",50],["Gestion de patrimoine","/nos-offres/gestion-patrimoine/",1900],["Facture électronique","/nos-offres/comptabilite/facture-electronique-obligatoire-pour-tous-en-2026/",70],S("Conseil en assurance",1000),S("Affacturage",4600)]},
+  {h:"Audit et conseil",l:[["Audit et commissariat aux comptes","/nos-offres/audit-et-commissariat-aux-comptes/",5],["Gestion des risques","/nos-offres/gestion-des-risques/",90],["Assistance aux directions financières","/nos-offres/resourcing-assistance-operationnelle-directions-financieres/",170],["Prévention et restructuration","/nos-offres/prevention-restructuration-entreprise-en-difficulte/",5],S("Management de transition",4400),S("Audit RSE et CSRD",590),S("Cybersécurité",740)]},
+  {h:"Social, RH et juridique",l:[["Gestion sociale et paie","/nos-offres/gestion-sociale-et-paie/",5],["Juridique","/nos-offres/juridique/",210],S("Ressources humaines (janvier 2027)",35)]},
+  {h:"Créer, développer, transmettre",l:[["Création et reprise d'entreprise","/nos-offres/creation-reprise-entreprise/",260],["Cession, acquisition et transmission","/nos-offres/cession-acquisition-transmission-entreprise/",5],["Conseil en innovation","/nos-offres/conseil-innovation/",40],["Développement à l'international","/nos-offres/developpement-a-linternational/",30],["S'implanter en France","/nos-offres/international-implantation-sur-le-marche-francais/",5],["Accompagnement RSE","/nos-offres/accompagnement-rse/",260],["Gestion des appels d'offres","/nos-offres/gestion-des-appels-doffres/",null],["Formation professionnelle","/nos-offres/formation-professionnelle/",8100],S("Levée de fonds",72)]}
+ ]},
+ {lab:"Vos enjeux",cols:[
+  {h:"Piloter",l:[["Pilotage d'entreprise","/besoin/expert-comptable-pme/pilotage-dentreprise/",5],["Comptabilité analytique","/besoin/expert-comptable-pme/pilotage-dentreprise/comptabilite-analytique/",2400],["Reporting et tableau de bord","/besoin/expert-comptable-pme/pilotage-dentreprise/reporting-tableau-de-bord/",5],["Gestion de trésorerie","/besoin/expert-comptable-pme/gestion-de-tresorerie/",null],S("Soldes intermédiaires de gestion",880)]},
+  {h:"Sécuriser",l:[["Contrôle interne","/besoin/expert-comptable-pme/performance-de-lentreprise/controle-interne/",5],["Cartographie des risques","/nos-offres/gestion-des-risques/cartographie-des-risques/",2400],["Performance de l'entreprise","/besoin/expert-comptable-pme/performance-de-lentreprise/",480]]},
+  {h:"Se développer",l:[["Développer son entreprise","/besoin/expert-comptable-pme/developper-son-entreprise/",null],["Accompagnement du dirigeant","/besoin/expert-comptable-pme/accompagnement-du-chef-d-entreprise/",null]]}
+ ]},
+ {lab:"Votre profil",cols:[
+  {h:"Votre structure",l:[["PME","/besoin/expert-comptable-pme/",260],["TPE, artisan, commerçant","/besoin/expert-comptable-artisan-commercant-tpe/",320],["Profession libérale","/besoin/expert-comptable-profession-liberale/",720],["Franchise et réseaux","/besoin/expert-comptable-franchise-reseaux/",210],["Association et ESS","/besoin/expert-comptable-association/",390],["Comité social et économique (CSE)","/besoin/expert-comptable-comite-social-economique-cse/",320],["Collectivités et secteur public","/besoin/collectivites-secteur-public/",null],S("Start-up",90)]},
+  {h:"Votre fonction",l:[S("Dirigeant",5),S("Direction financière (DAF)",5),S("Direction des ressources humaines",5)]}
+ ],all:["Tous les profils","/besoin/profils/"]},
+ {lab:"Vos secteurs",cols:[
+  {h:"Votre secteur d'activité",l:[["Bâtiment","/besoin/expert-comptable-batiment/",480],["Café, hôtel, restaurant","/besoin/expert-comptable-cafe-hotel-restaurant-chr/",10],["Agricole","/besoin/expert-comptable-agricole/",170],["Sport","/besoin/cabinet-conseil-sport/",50],["LMNP et LMP","/besoin/expert-comptable-lmnp-lmp/",5],S("Immobilier",1300),S("E-commerce",320),S("Pharmacie",140),S("Industrie",70),S("Viticulture",70)]}
+ ]},
+ {lab:"Nos agences",u:"/trouver-une-agence/",cols:[
+  {h:"Les grandes villes",l:[["Expert-comptable à Paris","/agences-expertise-comptable-paris/",2900],["Expert-comptable à Lyon","/agences-expertise-comptable-lyon/",1600],["Expert-comptable à Toulouse","/agences-expertise-comptable-toulouse/",1000],["Expert-comptable à Nantes","/agences-expertise-comptable-nantes/",1000],["Expert-comptable à Bordeaux","/agence/expert-comptable-bordeaux/",1000],["Expert-comptable à Montpellier","/agence/expert-comptable-montpellier/",1000]]},
+  {h:" ",l:[["Expert-comptable à Nice","/agences-expertise-comptable-nice/",720],["Expert-comptable à Rouen","/agence/expert-comptable-rouen/",720],["Expert-comptable à Lille","/agences-expertise-comptable-lille/",590],["Expert-comptable à Rennes","/agences-expertise-comptable-rennes/",590],["Expert-comptable à Strasbourg","/agences-expertise-comptable-strasbourg/",590]]}
+ ],all:["Trouver l'agence la plus proche parmi nos 230 agences","/trouver-une-agence/"],noAllLink:true},
+ {lab:"Ressources",cols:[
+  {h:"Lire et écouter",l:[["Blog Magaz'in","/magazin/"],["Actualités","/actualites/"],["Livres blancs","/magazin-tag/ebook/"],["Infographies","/magazin-tag/infographie/"],["Podcasts","/podcasts/"]]},
+  {h:"Tester",l:[["Quiz création d'entreprise","/quiz-tester-son-projet-de-creation-d-entreprise/"],["Diagnostic de gestion","/autodiagnostic-etes-vous-un-bon-gestionnaire/"]]}
+ ]},
+ {lab:"Inexweb",cols:[
+  {h:"Le logiciel",l:[["Présentation d'Inexweb","/inexweb/"],["Contact et demande de démo","/contact-inexweb/"],["Aide Inexweb","https://aide.inexweb.fr/"]]},
+  {h:"Par métier",l:[["Bâtiment","/inexweb/batiment-artisan-btp/"],["Automobile","/inexweb/garage-automobile/"],["Commerçant","/inexweb/commercant/"],["Négoce","/inexweb/negoce/"],["Point de vente","/inexweb/point-de-vente/"]]}
+ ],inexNote:true}
+];
+const IE=[["Le groupe In Extenso","/decouvrir-in-extenso/groupe-in-extenso/"],["Chiffres clés","/decouvrir-in-extenso/chiffres-cles/"],["Notre raison d'être","/decouvrir-in-extenso/raison-etre-in-extenso/"],["Notre histoire","/decouvrir-in-extenso/histoire/"],["Témoignages de nos clients","/temoignage/"],["Espace presse","/decouvrir-in-extenso/espace-presse/"],["Notre présence à l'international","/decouvrir-in-extenso/in-extenso-a-linternational/"]];
+const tip=document.getElementById('tip');
+function link(t,u,v){const a=document.createElement('a');a.textContent=t;a.dataset.u=u;if(v!=null)a.dataset.v=v;return a}
+function soon(t,v){const d=document.createElement('span');d.className='soon';d.innerHTML=t+'<span class="tag">à créer</span>';d.dataset.v=v;d.dataset.s=1;return d}
+const nav=document.getElementById('nav');
+NAV.forEach(m=>{
+ const it=document.createElement('div');it.className='item';
+ const lab=m.u?link(m.lab,m.u):Object.assign(document.createElement('span'),{textContent:m.lab,className:'nc'});
+ lab.classList.add('lab');if(!m.u)lab.dataset.nc=1;if(m.note)lab.dataset.n=m.note;
+ it.appendChild(lab);
+ const mg=document.createElement('div');mg.className='mega';const in2=document.createElement('div');in2.className='in2';
+ m.cols.forEach(c=>{const col=document.createElement('div');col.className='col';col.innerHTML='<h4>'+c.h+'</h4>';
+  c.l.forEach(x=>col.appendChild(x.soon?soon(x.soon,x.v):link(x[0],x[1],x[2])));in2.appendChild(col)});
+ mg.appendChild(in2);
+ if(m.all){const f=document.createElement('div');f.className='foot';
+  if(m.noAllLink){f.innerHTML='<span style="font-size:13px;color:#555">L\'intitulé « Nos agences » mène à /trouver-une-agence/, la porte d\'entrée vers toutes les agences.</span>'}
+  else{const a=link(m.all[0]+' →',m.all[1]);a.className='all';f.appendChild(a)}
+  mg.appendChild(f)}
+ it.appendChild(mg);nav.appendChild(it)});
+const ie=document.getElementById('ie');IE.forEach(x=>ie.appendChild(link(x[0],x[1])));
+document.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+// compte des liens
+const n=document.querySelectorAll('header.main a[data-u], .top a[data-u]').length+5;
+document.getElementById('k1').textContent=n;
+document.getElementById('soon').onchange=e=>document.body.classList.toggle('show-soon',e.target.checked);
+document.addEventListener('mousemove',e=>{
+ const t=e.target.closest('[data-u],[data-s],[data-nc]');
+ if(!t){tip.style.display='none';return}
+ let h='';
+ if(t.dataset.s)h='Page à créer, prévue dans la roadmap éditoriale'+(t.dataset.v?' · '+Number(t.dataset.v).toLocaleString('fr-FR')+' recherches/mois':'');
+ else if(t.dataset.nc)h='Intitulé non cliquable, il ouvre seulement le sous-menu';
+ else{h=(t.dataset.u.startsWith('http')?t.dataset.u:'inextenso.fr'+t.dataset.u);if(t.dataset.v)h+=' · '+Number(t.dataset.v).toLocaleString('fr-FR')+' recherches/mois';if(t.dataset.n)h+='<br>'+t.dataset.n}
+ tip.innerHTML=h;tip.style.display='block';tip.style.left=Math.min(e.clientX+14,innerWidth-380)+'px';tip.style.top=(e.clientY+16)+'px'});
+</script>
+</body>
+</html>
